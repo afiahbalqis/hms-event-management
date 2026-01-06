@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.header {
+    background-color: #2c2c2c;
+    padding: 15px 30px;
+    overflow: hidden;
+}
+
+/* Logo */
+.header img {
+    height: 60px;
+    float: left;
+}
+
+/* Navigation */
+.header-right {
+    float: right;
+    margin-top: 20px;
+}
+
+.header-right a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.header-right a:hover {
+    color: #f4c430;
+}
+
+/* =========================
+   PAGE TITLE
+   ========================= */
+.header h1 {
+    clear: both;
+    text-align: center;
+    color: #ffffff;
+    margin-top: 15px;
+    font-size: 28px;
+}
+
+/* =========================
+   CONTAINER
+   ========================= */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* =========================
+   ABOUT PAGE
+   ========================= */
+.about-page {
+    background-color: #ffffff;
+    padding: 50px 0;
+}
+
+.about-page h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c2c2c;
+}
+
+.about-page h2 {
+    margin-top: 25px;
+    color: #444;
+}
+
+.about-page p {
+    margin-top: 10px;
+    text-align: justify;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+footer {
+    background-color: #2c2c2c;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+@media (max-width: 768px) {
+
+    .header img {
+        float: none;
+        display: block;
+        margin: auto;
+    }
+
+    .header-right {
+        float: none;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .header-right a {
+        display: inline-block;
+        margin: 10px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+}
